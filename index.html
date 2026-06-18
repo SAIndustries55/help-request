@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Need Help?</h1>
+  <button onclick="sendHelp()"
+style="font-size:40px;padding:30px;">
+    REQUEST HELP
+  </button>
+
+  <scrip>
+    async function sendHelp() {
+      await
+fetch("https://discord.com/api/webhooks/1516962712175771832/NR_r_4sZyKRZMxOClnqde8XJHTtQo-2fhmLuM2Ale4DMIRTtE7k7LTWHIZtvmqBVZj9P", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+         content: "HELP NEEDED AT BM6"
+        })
+      });
+      document.body.innerHTML = "<h1>Help request sent.</h1>;
+     }
+    </scrip>
+</body>
+</html>
